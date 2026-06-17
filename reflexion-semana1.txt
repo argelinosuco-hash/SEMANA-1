@@ -1,0 +1,6 @@
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+Pienso que el uso responsable de la información en internet es muy importante porque permite compartir contenidos verdaderos y evitar la desinformación. 
+Además, la participación ciudadana ayuda a que las personas expresen sus opiniones y contribuyan al bienestar de la sociedad. 
+Por otro lado, herramientas como Git facilitan la organización del trabajo técnico y permiten que varias personas trabajen en un mismo proyecto de forma ordenada. 
+También ayudan a guardar cambios y evitar errores. Considero que estos tres aspectos están relacionados porque todos requieren responsabilidad, colaboración y respeto.
+Gracias a ello se pueden desarrollar proyectos de manera eficiente y promover una convivencia digital más segura y participativa.
